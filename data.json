@@ -1,0 +1,148 @@
+{
+  "updated": "2026-11-30T15:00:00+09:00",
+  "updatedLabel": "11월 30일 (월) 15:00",
+  "header": {
+    "title": "들깨 비서실",
+    "live": "LIVE",
+    "dateLabel": "11.30"
+  },
+  "office": {
+    "bubble": "오늘 출첵 2건 다 끝냈고, 12/3 체험단 2건 남았어요!",
+    "bubbles": [
+      "오늘 생일 축하해요! 맛있는 저녁 드세요 🎂",
+      "롯데 8,800캔디, W컨셉 3,730P 모았어요!",
+      "감탄계숯불치킨 글에 새 댓글 2개 왔어요!",
+      "12/9 이사까지 9일, 체크리스트 같이 챙겨요!"
+    ],
+    "hint": "들깨를 톡 눌러 보세요 ✨"
+  },
+  "summary": [
+    { "value": "2건", "label": "오늘 출첵", "tone": "sage" },
+    { "value": "4건", "label": "마감 체험단", "tone": "coral" },
+    { "value": "5건", "label": "발표 대기", "tone": "sky" },
+    { "value": "D-9", "label": "12/9 이사", "tone": "yellow" }
+  ],
+  "cards": [
+    {
+      "id": "campaigns",
+      "icon": "📝",
+      "title": "체험단 일정",
+      "badge": "마감 4",
+      "tone": "coral",
+      "highlights": [
+        "<strong>율하 황소돌곱창 · 어선당</strong> 12/3 마감 (D-3)",
+        "발표 대기 5건 · 내일 <strong>12/1</strong> 마블드·핀란디아"
+      ],
+      "sections": [
+        {
+          "title": "마감 임박",
+          "items": [
+            { "name": "율하 황소돌곱창", "sub": "레뷰 · 방문 완료, 원고만 남음", "side": "12/3", "dday": "D-3", "ddayTone": "hot" },
+            { "name": "어선당", "sub": "리뷰노트", "side": "12/3", "dday": "D-3", "ddayTone": "hot" },
+            { "name": "금성침대 파주운정점", "sub": "레뷰", "side": "12/7", "dday": "D-7" },
+            { "name": "심바떡볶이", "sub": "리뷰노트", "side": "12/11", "dday": "D-11" }
+          ]
+        },
+        {
+          "title": "발표 대기",
+          "items": [
+            { "name": "마블드 한우 들안길점", "sub": "리뷰노트 · 신청 완료", "side": "12/1", "dday": "D-1" },
+            { "name": "핀란디아 아울렛", "sub": "리뷰노트", "side": "12/1", "dday": "D-1" },
+            { "name": "쿠키마리 케이크샵", "sub": "리뷰노트 · 딸기케이크 1호", "side": "12/2", "dday": "D-2" },
+            { "name": "에트렌느 죽전점", "sub": "리뷰노트 · 스테이크+파스타", "side": "12/6", "dday": "D-6" },
+            { "name": "빵의정원", "sub": "리뷰노트 · 딸기케이크 1호", "side": "12/8", "dday": "D-8" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blog",
+      "icon": "💛",
+      "title": "블로그 현황",
+      "badge": "댓글 2",
+      "tone": "sage",
+      "highlights": [
+        "전체 이웃 <strong>1,708</strong> · 서로이웃 <strong>1,523</strong>",
+        "새 댓글 2 · yuuuzin(11/30), 해밍(11/29)"
+      ],
+      "sections": [
+        {
+          "title": "LILY의 또 LOG",
+          "items": [
+            { "name": "전체 이웃", "sub": "서로이웃 포함", "side": "1,708명" },
+            { "name": "서로이웃", "sub": "맞이웃", "side": "1,523명" }
+          ]
+        },
+        {
+          "title": "새 댓글",
+          "items": [
+            { "name": "yuuuzin 님", "sub": "감탄계숯불치킨 글", "side": "11/30" },
+            { "name": "해밍 님", "sub": "감탄계숯불치킨 글", "side": "11/29" }
+          ]
+        },
+        {
+          "title": "원고 작성",
+          "items": [
+            { "name": "구글 드라이브 전환 완료", "sub": "사진은 채팅으로 받아 순서대로 넣어요", "side": "완료", "dday": "OK", "ddayTone": "done" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "points",
+      "icon": "🎁",
+      "title": "출석 · 포인트",
+      "badge": "오늘 완료",
+      "tone": "yellow",
+      "highlights": [
+        "롯데면세점 <strong>8,800캔디</strong> · L.POINT 2,236P",
+        "W컨셉 사용가능 <strong>3,730P</strong> (+120P 예정)"
+      ],
+      "sections": [
+        {
+          "title": "오늘 출석",
+          "items": [
+            { "name": "롯데면세점", "sub": "+30캔디 적립", "side": "11/30", "dday": "완료", "ddayTone": "done" },
+            { "name": "W컨셉", "sub": "출석 100P + 하트 120P", "side": "11/30", "dday": "완료", "ddayTone": "done" }
+          ]
+        },
+        {
+          "title": "보유 현황",
+          "items": [
+            { "name": "롯데면세점 캔디", "sub": "총 보유", "side": "8,800캔디" },
+            { "name": "L.POINT", "sub": "롯데면세점 연동", "side": "2,236P" },
+            { "name": "W컨셉 포인트", "sub": "사용가능 3,730P · 적립예정 120P", "side": "3,850P" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule",
+      "icon": "📌",
+      "title": "주요 일정",
+      "badge": "D-9",
+      "tone": "sky",
+      "highlights": [
+        "<strong>12/9(수)</strong> 이사 · 보증금 반환·전입신고",
+        "<strong>12/12(토)</strong> 네이버페이 발레용품 리뷰 4건"
+      ],
+      "sections": [
+        {
+          "title": "이사 · 마감",
+          "items": [
+            { "name": "이사 체크리스트", "sub": "보증금 반환 · 전입신고", "side": "12/9(수)", "dday": "D-9", "ddayTone": "hot" },
+            { "name": "네이버페이 발레용품 리뷰", "sub": "4건 마감", "side": "12/12(토)", "dday": "D-12" }
+          ]
+        },
+        {
+          "title": "공공기관 퀴즈 발표",
+          "items": [
+            { "name": "국가보훈부 퀴즈", "sub": "당첨 발표", "side": "12/2", "dday": "D-2" },
+            { "name": "지진안전 퀴즈", "sub": "당첨 발표", "side": "12/4", "dday": "D-4" },
+            { "name": "국민연금 퀴즈 2종", "sub": "당첨 발표", "side": "12/31", "dday": "D-31" }
+          ]
+        }
+      ]
+    }
+  ]
+}
