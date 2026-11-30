@@ -165,7 +165,7 @@
     var scene = el('scene');
     scene.classList.add('happy');
     clearTimeout(state.happyTimer);
-    state.happyTimer = setTimeout(function () { scene.classList.remove('happy'); }, 1700);
+    state.happyTimer = setTimeout(function () { scene.classList.remove('happy'); }, 2400);
     cycleBubble();
   }
 

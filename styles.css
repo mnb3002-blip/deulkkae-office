@@ -179,14 +179,15 @@ body{
 .heart.h1{transform:translate(150px,120px)}
 .heart.h2{transform:translate(178px,128px)}
 .heart.h3{transform:translate(132px,132px)}
-.scene-card.happy .heart{animation:heartUp 1.5s ease-out forwards}
+.scene-card.happy .heart{animation:heartUp 2.2s ease-out forwards}
 .scene-card.happy .heart.h1{animation-delay:0s}
-.scene-card.happy .heart.h2{animation-delay:.14s}
-.scene-card.happy .heart.h3{animation-delay:.28s}
+.scene-card.happy .heart.h2{animation-delay:.18s}
+.scene-card.happy .heart.h3{animation-delay:.36s}
 @keyframes heartUp{
-  0%{opacity:0;transform:translate(var(--x,150px),124px) scale(.5)}
-  25%{opacity:1}
-  100%{opacity:0;transform:translate(var(--x,150px),88px) scale(1.15)}
+  0%{opacity:0;transform:translate(var(--x,150px),126px) scale(.45)}
+  22%{opacity:1;transform:translate(var(--x,150px),112px) scale(.9)}
+  70%{opacity:.9;transform:translate(var(--x,150px),92px) scale(1.1)}
+  100%{opacity:0;transform:translate(var(--x,150px),74px) scale(1.25)}
 }
 .heart.h1{--x:150px}
 .heart.h2{--x:178px}
