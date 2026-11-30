@@ -283,6 +283,7 @@ body{
   display:flex;gap:7px;font-size:12.5px;line-height:1.42;color:var(--ink-soft);
   letter-spacing:-.01em;
 }
+.highlights li > span{display:block;min-width:0}
 .highlights li::before{
   content:"";flex:0 0 auto;width:5px;height:5px;border-radius:50%;
   background:#E7D3B4;margin-top:6.5px;
@@ -312,6 +313,7 @@ body{
 
 /* ---------- bottom sheet ---------- */
 .sheet-wrap{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet-wrap[hidden]{display:none}
 .sheet-veil{
   position:absolute;inset:0;background:rgba(74,59,43,.34);
   backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px);

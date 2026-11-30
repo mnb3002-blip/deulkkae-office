@@ -60,7 +60,7 @@
       node.style.transitionDelay = (0.06 * (i + 1)) + 's';
 
       var highlights = (card.highlights || []).map(function (line) {
-        return '<li>' + mini(line) + '</li>';
+        return '<li><span>' + mini(line) + '</span></li>';
       }).join('');
 
       node.innerHTML =
